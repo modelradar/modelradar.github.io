@@ -1,0 +1,54 @@
+#compare-controls {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr)) minmax(155px,.6fr) auto;
+  gap:14px 20px;
+  color:var(--muted);
+  font-size:14px;
+  font-weight:550;
+}
+#compare-controls select,#compare-controls .switch { margin-top:6px; min-height:46px }
+#compare-controls select {
+  display:block;
+  width:100%;
+  padding:0 10px;
+  font:inherit;
+  font-size:16px;
+  background:var(--surface);
+  color:var(--ink);
+  border:1px solid var(--line);
+  border-radius:9px;
+  cursor:pointer;
+}
+#compare-controls select:hover { border-color:var(--accent) }
+#compare-controls .switch button { flex:1; min-height:38px }
+#compare .detail p { max-width:none; text-wrap:pretty }
+#compare-status { color:var(--ink) }
+.compare-segment { margin-top:16px; padding-top:16px; border-top:1px solid var(--line) }
+.compare-segment h3 { font-size:15px; font-weight:600; margin:0 }
+.compare-segment p { font-size:14px }
+#compare summary { color:var(--accent); padding-block:8px }
+#compare table { table-layout:fixed; white-space:normal; overflow-wrap:anywhere }
+#compare th,#compare td { padding:8px 6px }
+#compare th:first-child { padding-left:0; width:22% }
+#compare tr>:last-child { padding-right:0 }
+#compare thead th { font-size:14px }
+#compare-scores tr>:last-child { width:16% }
+#compare-prices tbody tr:first-child td,#compare-prices tbody tr:last-child td { font-family:inherit }
+@media(max-width:900px) {
+  #compare-controls { grid-template-columns:repeat(2,minmax(0,1fr)) }
+}
+@media(max-width:700px) {
+  #compare-controls { gap:12px }
+  #compare-controls .switch button { min-height:44px }
+  #compare-controls select { min-height:52px; padding-inline:5px }
+  #compare th,#compare td { padding-inline:3px; font-size:13px }
+  #compare thead th { font-size:13px }
+  #compare-scores tr>:last-child { width:20% }
+  #compare-prices th:first-child { width:24% }
+}
+@media(max-width:480px) {
+  #compare-controls { grid-template-columns:minmax(0,1fr) }
+  #compare-controls label { display:grid; grid-template-columns:32% minmax(0,1fr); align-items:center; gap:8px; overflow-wrap:anywhere }
+  #compare-controls select { margin:0; min-height:44px }
+  .compare-segment .row { gap:5px }
+}

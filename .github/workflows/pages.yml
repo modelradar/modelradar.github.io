@@ -1,0 +1,70 @@
+name: ModelRadar Pages
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '53 1,5,9,13 * * *' # 09:53, 13:53, 17:53, 21:53 Asia/Shanghai
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: modelradar-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main' && github.repository == 'modelradar/modelradar.github.io'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      digest: ${{ steps.verify.outputs.digest }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - name: Refresh sources
+        env:
+          EXPORT_DATA_API_KEY: ${{ secrets.EXPORT_DATA_API_KEY }}
+        run: node scripts/sync-data.mjs
+      - name: Build and verify static HTML and data freshness
+        id: verify
+        run: |
+          node scripts/build.mjs --dist
+          node scripts/verify.mjs --dist
+          node --test scripts/*.test.mjs
+          node scripts/check-freshness.mjs
+          digest=$(node scripts/check-deployment.mjs --digest)
+          echo "digest=$digest" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+  deploy:
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v5
+        id: publish
+  verify-live:
+    needs: [build, deploy]
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - name: Verify public pages match this build and raw JSON paths return 404
+        run: node scripts/check-deployment.mjs
+        env:
+          EXPECTED_DIGEST: ${{ needs.build.outputs.digest }}

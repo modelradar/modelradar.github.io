@@ -1,0 +1,8 @@
+/dist/
+/reference/
+.env
+.env.*
+intelligence-trends.json
+model-leaderboards.json
+quota-estimates.json
+.DS_Store

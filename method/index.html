@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Codex 评分方法、额度统计与数据来源 · ModelRadar</title>
+  <meta name="description" content="ModelRadar 使用公开测评快照，不读取你的账号、密钥或用量。">
+  <link rel="canonical" href="https://modelradar.github.io/method/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://modelradar.github.io/method/">
+  <link rel="alternate" hreflang="en" href="https://modelradar.github.io/en/method/">
+  <link rel="alternate" hreflang="x-default" href="https://modelradar.github.io/method/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:image" content="https://modelradar.github.io/assets/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ModelRadar 模型评分与推理强度对比">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:site_name" content="ModelRadar">
+  <meta property="og:title" content="Codex 评分方法、额度统计与数据来源">
+  <meta property="og:description" content="ModelRadar 使用公开测评快照，不读取你的账号、密钥或用量。">
+  <meta property="og:url" content="https://modelradar.github.io/method/">
+  <link rel="icon" href="../assets/radar.svg">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Codex 评分方法、额度统计与数据来源","description":"ModelRadar 使用公开测评快照，不读取你的账号、密钥或用量。","url":"https://modelradar.github.io/method/","inLanguage":"zh-Hans","isPartOf":{"@type":"WebSite","@id":"https://modelradar.github.io/#website","name":"ModelRadar","url":"https://modelradar.github.io/","inLanguage":["zh-Hans","en"]},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://modelradar.github.io/"},{"@type":"ListItem","position":2,"name":"Codex 评分方法、额度统计与数据来源","item":"https://modelradar.github.io/method/"}]}}</script>
+  <script src="../assets/site.js" defer></script>
+
+
+  <noscript><style>.js-only,#theme{display:none!important} .grid{display:block}</style></noscript>
+<script data-analytics="baidu-tongji">
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?49d45ae969b05ec81d31517b46b4b378";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</head>
+<body>
+<header><div class="wrap top">
+  <a class="brand" href="../"><img src="../assets/radar.svg" width="36" height="36" alt="">ModelRadar</a>
+  <nav aria-label="主导航"><a href="../">模型监测</a><a href="../compare/">模型对比</a><a href="../models/">模型档案</a><a href="../effort/">推理强度</a><a href="../round/">历史轮次</a><a href="../quota/">套餐额度</a><a href="../prices/">中转报价</a><a href="../method/" aria-current="page">评分方法</a></nav>
+  <div class="actions"><a class="recharge" href="https://www.hvoyai.com/recharge/" target="_blank" rel="noopener">禾维 AI 代充 ↗</a><a id="language" href="../en/method/" lang="en">EN</a>
+  <button id="theme" aria-label="切换深浅主题" aria-pressed="false" title="切换深浅主题">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.4 14.2A9 9 0 0 1 9.8 3.6 9 9 0 1 0 20.4 14.2Z"/></svg>
+  </button></div>
+</div></header>
+<main class="wrap"><ol class="crumbs" aria-label="当前位置"><li><a href="../">首页</a></li><li><span aria-current="page">Codex 评分方法、额度统计与数据来源</span></li></ol><div class="heading"><h1>Codex 评分方法、额度统计与数据来源</h1><p class="intro">ModelRadar 使用公开测评快照，不读取你的账号、密钥或用量。</p></div>
+<section class="panel detail"><div class="row"><h2>四项任务如何计分</h2><a href="../round/codex-four-repeat-oauth-20261213/">2026-12-13 10:35</a></div><p>最近一轮开始于 2026-12-13 10:35（UTC+8），满分 150。codex-four-weighted-150-v2 · Combined 60 分、Pompeii 45 分、Pelican 22.5 分、Candy 22.5 分</p>
+    <p>各强度分别展示上游总分，不跨强度求和。High 是首页默认推理强度，不代表模型最高分。先按原始分数判定并列、计算差值，再显示到一位小数，因此显示相同不一定并列。</p></section><section class="panel detail"><div class="row"><h2>哪些轮次可以比较</h2><a href="../round/">查看协议段</a></div><p>共 11 个协议段。相邻轮次的 compatibility_key 改变时就开始新段，即使 protocol 名称和权重相同。仅在同段相邻两轮都有同一模型、同一推理强度的分数时计算变化。缺测或换段时曲线断开，不跨过缺测补算。「—」不是零分，单次下降不能证明模型能力退化。</p>
+    <p>曲线按轮次等距排列，时间均按 UTC+8 显示。选择的对比模型与主题只保存在当前浏览器。</p></section><section class="panel detail"><div class="row"><h2>套餐额度</h2><a href="../quota/">按厂商查看</a></div><p>2026-12-14 19:20 (UTC+8) · 设备自行上报当前窗口用量，上游按账号去重，按账号窗口统计。上游最低设备数为 3，设备数不等于有效样本数。估算值为按置信度和覆盖度加权的中位数。P10 和 P90 为第 10 和第 90 百分位数，不是保证上下限。</p>
+    <p>有效样本取 sampleCount，上报账号样本取 reportedAccountSamples。仅展示状态为 available 的金额，将 capMicroUsd 除以 1,000,000 换算为 API 等值美元。套餐、档位、窗口和价格版本分列，不累加。金额不是个人余额、剩余请求数或重置倒计时。</p></section><section class="panel detail"><div class="row"><h2>中转报价</h2></div><p>2026-12-14 08:10 (UTC+8) · 来自禾维 AI，按每百万 Token 的人民币输入价排序，同价按输出价排序。渠道报价不参与模型评分。 渠道名称由商家自述，并非本站实测结果。</p></section><section class="panel detail"><div class="row"><h2>核对上游数据</h2></div><ul><li><a href="https://codexradar.com/">codexradar.com</a></li><li><a href="https://codexradar.com/data/intelligence-trends.json">测评轮次与原始分数 (JSON)</a></li><li><a href="https://speed-api.codexradar.com/api/agent-speed/public/quota-estimates">额度估算与样本 (JSON)</a></li><li>渠道报价来自禾维 AI 的公开数据。</li></ul><p class="note">上游数据会更新，核对时请先确认轮次开始时间或快照时间。</p></section><aside class="handoff row"><div>对比 API 中转站的在线率、模型支持和价格</div><a class="" href="https://www.hvoyai.com/leaderboard/?utm_source=modelradar&amp;utm_medium=referral&amp;utm_campaign=model-selection&amp;utm_content=zh-method-directory" target="_blank" rel="noopener">查看禾维 AI 榜单 ↗</a></aside>
+</main>
+<footer class="wrap row"><span>ModelRadar · <a href="../method/">方法与来源</a></span>
+<span>评分与额度: <a href="https://codexradar.com/">codexradar.com</a> · 报价: <a class="" href="https://www.hvoyai.com/?utm_source=modelradar&amp;utm_medium=referral&amp;utm_campaign=model-selection&amp;utm_content=zh-method-footer" target="_blank" rel="noopener">hvoyai.com ↗</a></span></footer>
+</body></html>

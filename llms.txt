@@ -1,0 +1,29 @@
+# ModelRadar
+
+> Codex scores by effort from codexradar.com. Only compare adjacent results within a scoring protocol. Quota estimates are not account balances. Relay prices are provided by hvoyai.com.
+
+## 中文
+
+- [GPT 雷达与 Codex 雷达｜模型评分趋势、推理强度对比](https://modelradar.github.io/)
+- [Codex 模型对比：评分、波动与 API 价格](https://modelradar.github.io/compare/)
+- [GPT / Codex 最近降智了吗？相邻轮次表现对比](https://modelradar.github.io/performance/)
+- [GPT / Codex 推理强度怎么选？各档实测对比](https://modelradar.github.io/effort/)
+- [GPT / Codex 近 7 天表现周报 · 截至 2026-12-13](https://modelradar.github.io/weekly/)
+- [Codex 模型评分与推理强度对比](https://modelradar.github.io/models/)
+- [Codex 历史测评轮次](https://modelradar.github.io/round/)
+- [AI 套餐额度估算与价格版本](https://modelradar.github.io/quota/)
+- [GPT 模型 API 中转报价对比](https://modelradar.github.io/prices/)
+- [Codex 评分方法、额度统计与数据来源](https://modelradar.github.io/method/)
+
+## English
+
+- [GPT Radar & Codex Radar — Scores by Reasoning Effort](https://modelradar.github.io/en/)
+- [Compare Codex models: scores, variation and API prices](https://modelradar.github.io/en/compare/)
+- [Has GPT or Codex performance declined?](https://modelradar.github.io/en/performance/)
+- [Choosing GPT and Codex reasoning effort: benchmark results](https://modelradar.github.io/en/effort/)
+- [GPT and Codex weekly report through 2026-12-13](https://modelradar.github.io/en/weekly/)
+- [Codex model scores by reasoning effort](https://modelradar.github.io/en/models/)
+- [Codex benchmark archive](https://modelradar.github.io/en/round/)
+- [AI plan quota estimates by rate version](https://modelradar.github.io/en/quota/)
+- [GPT API relay prices](https://modelradar.github.io/en/prices/)
+- [Codex scoring, quota estimates and sources](https://modelradar.github.io/en/method/)

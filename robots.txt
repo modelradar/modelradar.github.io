@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://modelradar.github.io/sitemap.xml
